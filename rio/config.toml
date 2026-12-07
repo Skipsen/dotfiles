@@ -1,0 +1,22 @@
+# Globale Einstellungen ganz oben
+
+[fonts]
+size = 14
+
+[window]
+opacity = 0.95
+blur = true
+
+[navigation]
+mode = "Tab"
+
+# Tastenkürzel (spezifisch für macOS)
+[bindings]
+keys = [
+  { key = "p", with = "super", action = "OpenCommandPalette" },
+  { key = "p", with = "super | shift", action = "None" },
+  { key = "right", with = "super", action = "SelectNextSplit" },
+  { key = "down", with = "super", action = "SelectNextSplit" },
+  { key = "left", with = "super", action = "SelectPrevSplit" },
+  { key = "up", with = "super", action = "SelectPrevSplit" }
+]
