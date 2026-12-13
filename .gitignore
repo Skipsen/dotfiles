@@ -6,4 +6,5 @@ Thumbs.db
 .env
 *secret*
 *token*
+!pi/extensions/token-usage.ts
 auth.json
