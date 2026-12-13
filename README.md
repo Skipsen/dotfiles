@@ -34,3 +34,11 @@ git -C "$HOME\Dev\dotfiles" pull
 * **Verteilen:**
   * Linux: `./ghostty/Linux-Ghostty.sh` (Ziel: `~/.config/ghostty/config.ghostty`)
   * macOS: `./ghostty/macOS-Ghostty.sh` (Ziel: `~/.config/ghostty/config.ghostty`)
+
+### Pi Extensions (`pi/`)
+
+* **Enthalten:** `orchi.ts`, `token-usage.ts` (nur Extensions, ohne Auth/Sessions/lokale Einstellungen).
+* **Verteilen:**
+  * Linux: `./pi/Linux-Pi.sh` (Ziel: `~/.pi/agent/extensions/`)
+  * macOS: `./pi/macOS-Pi.sh` (Ziel: `~/.pi/agent/extensions/`)
+  * Windows: `.\pi\Windows-Pi.ps1` (Ziel: `%USERPROFILE%\.pi\agent\extensions\`)
