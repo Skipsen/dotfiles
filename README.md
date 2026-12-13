@@ -27,3 +27,10 @@ git -C "$HOME\Dev\dotfiles" pull
   * Linux: `./rio/Linux-Rio-Terminal.sh` (Ziel: `~/.config/rio/config.toml`)
   * macOS: `./rio/macOS-Rio-Terminal.sh` (Ziel: `~/.config/rio/config.toml`)
   * Windows: `.\rio\Windows-Rio-Terminal.ps1` (Ziel: `%LOCALAPPDATA%\rio\config.toml`)
+
+### Ghostty (`ghostty/`)
+
+* **Hinweis:** Die enthaltene `config.ghostty` ist auf Linux ausgerichtet (`gtk-titlebar = false`, `ctrl+c`/`ctrl+v` sowie `ctrl+shift+alt+arrow_*` für Splits). Unter macOS ggf. lokal anpassen.
+* **Verteilen:**
+  * Linux: `./ghostty/Linux-Ghostty.sh` (Ziel: `~/.config/ghostty/config.ghostty`)
+  * macOS: `./ghostty/macOS-Ghostty.sh` (Ziel: `~/.config/ghostty/config.ghostty`)
